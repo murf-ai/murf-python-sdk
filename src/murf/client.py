@@ -59,7 +59,7 @@ class Murf(BaseClient):
 
         super().__init__(
             environment=environment,
-            api_key=api_key,
+            api_key=api_key or "",
             timeout=timeout,
             follow_redirects=follow_redirects,
             httpx_client=httpx_client
@@ -121,7 +121,7 @@ class AsyncMurf(AsyncBaseClient):
 
         super().__init__(
             environment=environment,
-            api_key=api_key,
+            api_key=api_key or "",
             timeout=timeout,
             follow_redirects=follow_redirects,
             httpx_client=httpx_client
