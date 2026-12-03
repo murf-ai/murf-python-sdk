@@ -23,6 +23,8 @@ class MurfEnvironment:
         uk: str,
         south_america: str,
         production: str,
+        finch_indic: str,
+        finch_global: str,
     ):
         self.base = base
         self.global_router = global_router
@@ -38,6 +40,8 @@ class MurfEnvironment:
         self.uk = uk
         self.south_america = south_america
         self.production = production
+        self.finch_indic = finch_indic
+        self.finch_global = finch_global
 
 
 MurfEnvironment.DEFAULT = MurfEnvironment(
@@ -55,4 +59,6 @@ MurfEnvironment.DEFAULT = MurfEnvironment(
     uk="https://uk.api.murf.ai",
     south_america="https://sa-east.api.murf.ai",
     production="wss://global.api.murf.ai/v1/speech",
+    finch_indic="wss://in.api.murf.ai",
+    finch_global="wss://us-east.api.murf.ai",
 )

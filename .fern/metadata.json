@@ -1,0 +1,36 @@
+{
+  "cliVersion": "5.215.0",
+  "generatorName": "fernapi/fern-python-sdk",
+  "generatorVersion": "5.41.17",
+  "generatorConfig": {
+    "client": {
+      "class_name": "BaseClient",
+      "filename": "base_client.py",
+      "exported_class_name": "Murf",
+      "exported_filename": "client.py"
+    },
+    "pydantic_config": {
+      "skip_validation": true
+    },
+    "additional_init_exports": [
+      {
+        "from": "dubbing_client",
+        "imports": [
+          "MurfDub"
+        ]
+      },
+      {
+        "from": "region",
+        "imports": [
+          "MurfRegion"
+        ]
+      }
+    ]
+  },
+  "originGitCommit": "5bed2293af2d617ac37f3c9fcb6b57f0e14185b6",
+  "originGitCommitIsDirty": false,
+  "invokedBy": "ci",
+  "requestedVersion": "2.4.0",
+  "ciProvider": "github",
+  "sdkVersion": "2.4.0"
+}

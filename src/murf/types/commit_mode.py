@@ -2,4 +2,4 @@
 
 import typing
 
-TextToSpeechModel = typing.Union[typing.Literal["FALCON", "GEN2"], typing.Any]
+CommitMode = typing.Union[typing.Literal["vad", "manual"], typing.Any]
