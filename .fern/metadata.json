@@ -30,7 +30,7 @@
   "originGitCommit": "5bed2293af2d617ac37f3c9fcb6b57f0e14185b6",
   "originGitCommitIsDirty": false,
   "invokedBy": "ci",
-  "requestedVersion": "2.4.0",
+  "requestedVersion": "2.4.1",
   "ciProvider": "github",
-  "sdkVersion": "2.4.0"
+  "sdkVersion": "2.4.1"
 }
