@@ -31,7 +31,9 @@ global_environment = MurfEnvironment(
     australia="https://au.api.murf.ai",
     eu_central="https://eu-central.api.murf.ai",
     uk="https://uk.api.murf.ai",
-    south_america="https://sa-east.api.murf.ai"
+    south_america="https://sa-east.api.murf.ai",
+    finch_indic="wss://in.api.murf.ai",
+    finch_global="wss://us-east.api.murf.ai",
 )
 
 us_east_environment = MurfEnvironment(
@@ -48,7 +50,9 @@ us_east_environment = MurfEnvironment(
     australia="https://au.api.murf.ai",
     eu_central="https://eu-central.api.murf.ai",
     uk="https://uk.api.murf.ai",
-    south_america="https://sa-east.api.murf.ai"
+    south_america="https://sa-east.api.murf.ai",
+    finch_indic="wss://in.api.murf.ai",
+    finch_global="wss://us-east.api.murf.ai",
 )
 
 us_west_environment = MurfEnvironment(
@@ -65,7 +69,9 @@ us_west_environment = MurfEnvironment(
     australia="https://au.api.murf.ai",
     eu_central="https://eu-central.api.murf.ai",
     uk="https://uk.api.murf.ai",
-    south_america="https://sa-east.api.murf.ai"
+    south_america="https://sa-east.api.murf.ai",
+    finch_indic="wss://in.api.murf.ai",
+    finch_global="wss://us-east.api.murf.ai",
 )
 
 eu_central_environment = MurfEnvironment(
@@ -82,7 +88,9 @@ eu_central_environment = MurfEnvironment(
     australia="https://au.api.murf.ai",
     eu_central="https://eu-central.api.murf.ai",
     uk="https://uk.api.murf.ai",
-    south_america="https://sa-east.api.murf.ai"
+    south_america="https://sa-east.api.murf.ai",
+    finch_indic="wss://in.api.murf.ai",
+    finch_global="wss://us-east.api.murf.ai",
 )
 
 in_environment = MurfEnvironment(
@@ -99,7 +107,9 @@ in_environment = MurfEnvironment(
     australia="https://au.api.murf.ai",
     eu_central="https://eu-central.api.murf.ai",
     uk="https://uk.api.murf.ai",
-    south_america="https://sa-east.api.murf.ai"
+    south_america="https://sa-east.api.murf.ai",
+    finch_indic="wss://in.api.murf.ai",
+    finch_global="wss://us-east.api.murf.ai",
 )
 
 jp_environment = MurfEnvironment(
@@ -116,7 +126,9 @@ jp_environment = MurfEnvironment(
     australia="https://au.api.murf.ai",
     eu_central="https://eu-central.api.murf.ai",
     uk="https://uk.api.murf.ai",
-    south_america="https://sa-east.api.murf.ai"
+    south_america="https://sa-east.api.murf.ai",
+    finch_indic="wss://in.api.murf.ai",
+    finch_global="wss://us-east.api.murf.ai",
 )
 
 au_environment = MurfEnvironment(
@@ -133,7 +145,9 @@ au_environment = MurfEnvironment(
     australia="https://au.api.murf.ai",
     eu_central="https://eu-central.api.murf.ai",
     uk="https://uk.api.murf.ai",
-    south_america="https://sa-east.api.murf.ai"
+    south_america="https://sa-east.api.murf.ai",
+    finch_indic="wss://in.api.murf.ai",
+    finch_global="wss://us-east.api.murf.ai",
 )
 
 kr_environment = MurfEnvironment(
@@ -150,7 +164,9 @@ kr_environment = MurfEnvironment(
     australia="https://au.api.murf.ai",
     eu_central="https://eu-central.api.murf.ai",
     uk="https://uk.api.murf.ai",
-    south_america="https://sa-east.api.murf.ai"
+    south_america="https://sa-east.api.murf.ai",
+    finch_indic="wss://in.api.murf.ai",
+    finch_global="wss://us-east.api.murf.ai",
 )
 
 me_environment = MurfEnvironment(
@@ -167,7 +183,9 @@ me_environment = MurfEnvironment(
     australia="https://au.api.murf.ai",
     eu_central="https://eu-central.api.murf.ai",
     uk="https://uk.api.murf.ai",
-    south_america="https://sa-east.api.murf.ai"
+    south_america="https://sa-east.api.murf.ai",
+    finch_indic="wss://in.api.murf.ai",
+    finch_global="wss://us-east.api.murf.ai",
 )
 
 sa_east_environment = MurfEnvironment(
@@ -184,7 +202,9 @@ sa_east_environment = MurfEnvironment(
     australia="https://au.api.murf.ai",
     eu_central="https://eu-central.api.murf.ai",
     uk="https://uk.api.murf.ai",
-    south_america="https://sa-east.api.murf.ai"
+    south_america="https://sa-east.api.murf.ai",
+    finch_indic="wss://in.api.murf.ai",
+    finch_global="wss://us-east.api.murf.ai",
 )
 
 uk_environment = MurfEnvironment(
@@ -201,7 +221,9 @@ uk_environment = MurfEnvironment(
     australia="https://au.api.murf.ai",
     eu_central="https://eu-central.api.murf.ai",
     uk="https://uk.api.murf.ai",
-    south_america="https://sa-east.api.murf.ai"
+    south_america="https://sa-east.api.murf.ai",
+    finch_indic="wss://in.api.murf.ai",
+    finch_global="wss://us-east.api.murf.ai",
 )
 
 ca_environment = MurfEnvironment(
@@ -218,7 +240,9 @@ ca_environment = MurfEnvironment(
     australia="https://au.api.murf.ai",
     eu_central="https://eu-central.api.murf.ai",
     uk="https://uk.api.murf.ai",
-    south_america="https://sa-east.api.murf.ai"
+    south_america="https://sa-east.api.murf.ai",
+    finch_indic="wss://in.api.murf.ai",
+    finch_global="wss://us-east.api.murf.ai",
 )
 
 
